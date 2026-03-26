@@ -1,0 +1,425 @@
+{
+  "livros": [
+    {
+      "id": "a3f2e9d1-6b7c-4f8a-9d12-1c3b5e7f9a01",
+      "titulo": "Dom Casmurro",
+      "autor": "Machado de Assis",
+      "genero": "Romance",
+      "quantidade": 5,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "b4c1d8e2-7a6f-4b9c-8e23-2d4c6f8a0b12",
+      "titulo": "O Alquimista",
+      "autor": "Paulo Coelho",
+      "genero": "Ficção",
+      "quantidade": 4,
+      "qtdEmprestados": 1
+    },
+    {
+      "id": "c5d2e7f3-8b5a-4c0d-9f34-3e5d7a9b1c23",
+      "titulo": "Capitães da Areia",
+      "autor": "Jorge Amado",
+      "genero": "Romance",
+      "quantidade": 6,
+      "qtdEmprestados": 1
+    },
+    {
+      "id": "d6e3f6a4-9c4b-4d1e-af45-4f6e8b0c2d34",
+      "titulo": "A Hora da Estrela",
+      "autor": "Clarice Lispector",
+      "genero": "Drama",
+      "quantidade": 3,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "e7f4a5b5-ad3c-4e2f-b056-5a7f9c1d3e45",
+      "titulo": "Vidas Secas",
+      "autor": "Graciliano Ramos",
+      "genero": "Regionalismo",
+      "quantidade": 5,
+      "qtdEmprestados": 1
+    },
+    {
+      "id": "f8a5b4c6-be2d-4f30-c167-6b8a0d2e4f56",
+      "titulo": "Memórias Póstumas de Brás Cubas",
+      "autor": "Machado de Assis",
+      "genero": "Romance",
+      "quantidade": 4,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "09b6c3d7-cf1e-4031-d278-7c9b1e3f5a67",
+      "titulo": "O Cortiço",
+      "autor": "Aluísio Azevedo",
+      "genero": "Naturalismo",
+      "quantidade": 4,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "1ac7d2e8-d01f-4132-e389-8dac2f4a6b78",
+      "titulo": "Iracema",
+      "autor": "José de Alencar",
+      "genero": "Romance",
+      "quantidade": 3,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "2bd8e1f9-e120-4233-f49a-9ebd3a5b7c89",
+      "titulo": "Grande Sertão: Veredas",
+      "autor": "João Guimarães Rosa",
+      "genero": "Romance",
+      "quantidade": 2,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "3ce9f0a1-f231-4334-a5ab-afce4b6c8d90",
+      "titulo": "Ensaio sobre a Cegueira",
+      "autor": "José Saramago",
+      "genero": "Ficção",
+      "quantidade": 5,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "11364b70-3dc9-4c15-b809-de55eb0d537b",
+      "titulo": "A Primeira Guerra Mundial",
+      "autor": "Martin Gilbert",
+      "genero": "não ficção",
+      "quantidade": 3,
+      "qtdEmprestados": 3
+    },
+    {
+      "id": "7520380f-6b3c-4fcc-8650-d6ed7c1f3f6e",
+      "titulo": "A Historia Monetaria Americana 1867-1960",
+      "autor": "Milton Friendman",
+      "genero": "Não ficção",
+      "quantidade": 2,
+      "qtdEmprestados": 1
+    }
+  ],
+  "emprestimos": [
+    {
+      "id": "emp-1774474330121",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "a3f2e9d1-6b7c-4f8a-9d12-1c3b5e7f9a01"
+      ],
+      "dataEmprestimo": "2026-03-25T21:32:10.105Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774474407944",
+      "usuarioId": "c5d2e7f3-8b5a-4c0d-9f34-3ddd7a9b1c23",
+      "livrosIds": [
+        "2bd8e1f9-e120-4233-f49a-9ebd3a5b7c89"
+      ],
+      "dataEmprestimo": "2026-03-25T21:33:27.937Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774474409383",
+      "usuarioId": "c5d2e7f3-8b5a-4c0d-9f34-3ddd7a9b1c23",
+      "livrosIds": [
+        "2bd8e1f9-e120-4233-f49a-9ebd3a5b7c89"
+      ],
+      "dataEmprestimo": "2026-03-25T21:33:29.376Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774474427280",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "09b6c3d7-cf1e-4031-d278-7c9b1e3f5a67"
+      ],
+      "dataEmprestimo": "2026-03-25T21:33:47.273Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774474428606",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "09b6c3d7-cf1e-4031-d278-7c9b1e3f5a67"
+      ],
+      "dataEmprestimo": "2026-03-25T21:33:48.600Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774474434758",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "09b6c3d7-cf1e-4031-d278-7c9b1e3f5a67"
+      ],
+      "dataEmprestimo": "2026-03-25T21:33:54.752Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774474436367",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "09b6c3d7-cf1e-4031-d278-7c9b1e3f5a67"
+      ],
+      "dataEmprestimo": "2026-03-25T21:33:56.360Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774474454823",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "1ac7d2e8-d01f-4132-e389-8dac2f4a6b78"
+      ],
+      "dataEmprestimo": "2026-03-25T21:34:14.816Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774474470319",
+      "usuarioId": "e7f4a5b5-ad3c-4e2f-b056-5adddc1d3e45",
+      "livrosIds": [
+        "3ce9f0a1-f231-4334-a5ab-afce4b6c8d90"
+      ],
+      "dataEmprestimo": "2026-03-25T21:34:30.313Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774475118847",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "e7f4a5b5-ad3c-4e2f-b056-5a7f9c1d3e45"
+      ],
+      "dataEmprestimo": "2026-03-25T21:45:18.833Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774475127196",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "c5d2e7f3-8b5a-4c0d-9f34-3e5d7a9b1c23"
+      ],
+      "dataEmprestimo": "2026-03-25T21:45:27.193Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774475128604",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "c5d2e7f3-8b5a-4c0d-9f34-3e5d7a9b1c23"
+      ],
+      "dataEmprestimo": "2026-03-25T21:45:28.601Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774475129394",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "c5d2e7f3-8b5a-4c0d-9f34-3e5d7a9b1c23"
+      ],
+      "dataEmprestimo": "2026-03-25T21:45:29.393Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774475130075",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "c5d2e7f3-8b5a-4c0d-9f34-3e5d7a9b1c23"
+      ],
+      "dataEmprestimo": "2026-03-25T21:45:30.073Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774475131163",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "c5d2e7f3-8b5a-4c0d-9f34-3e5d7a9b1c23"
+      ],
+      "dataEmprestimo": "2026-03-25T21:45:31.161Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774475131938",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "c5d2e7f3-8b5a-4c0d-9f34-3e5d7a9b1c23"
+      ],
+      "dataEmprestimo": "2026-03-25T21:45:31.937Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774475559684",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "d6e3f6a4-9c4b-4d1e-af45-4f6e8b0c2d34"
+      ],
+      "dataEmprestimo": "2026-03-25T21:52:39.666Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774475627648",
+      "usuarioId": "c5d2e7f3-8b5a-4c0d-9f34-3ddd7a9b1c23",
+      "livrosIds": [
+        "b4c1d8e2-7a6f-4b9c-8e23-2d4c6f8a0b12"
+      ],
+      "dataEmprestimo": "2026-03-25T21:53:47.642Z",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774476858921",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "f8a5b4c6-be2d-4f30-c167-6b8a0d2e4f56"
+      ],
+      "dataEmprestimo": "2026-03-25",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774476874810",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "f8a5b4c6-be2d-4f30-c167-6b8a0d2e4f56"
+      ],
+      "dataEmprestimo": "2026-03-25",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774476895954",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "e7f4a5b5-ad3c-4e2f-b056-5a7f9c1d3e45"
+      ],
+      "dataEmprestimo": "2026-03-25",
+      "status": "ativo"
+    },
+    {
+      "id": "emp-1774480296632",
+      "usuarioId": "b4c1d8e2-7a6f-4b9c-8e23-2ddd6f8a0b12",
+      "livrosIds": [
+        "11364b70-3dc9-4c15-b809-de55eb0d537b"
+      ],
+      "dataEmprestimo": "2026-03-25",
+      "status": "ativo"
+    },
+    {
+      "id": "emp-1774480315140",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "b4c1d8e2-7a6f-4b9c-8e23-2d4c6f8a0b12"
+      ],
+      "dataEmprestimo": "2026-03-25",
+      "status": "ativo"
+    },
+    {
+      "id": "emp-1774480338974",
+      "usuarioId": "e7f4a5b5-ad3c-4e2f-b056-5adddc1d3e45",
+      "livrosIds": [
+        "11364b70-3dc9-4c15-b809-de55eb0d537b"
+      ],
+      "dataEmprestimo": "2026-03-25",
+      "status": "ativo"
+    },
+    {
+      "id": "emp-1774480350342",
+      "usuarioId": "b4c1d8e2-7a6f-4b9c-8e23-2ddd6f8a0b12",
+      "livrosIds": [
+        "11364b70-3dc9-4c15-b809-de55eb0d537b"
+      ],
+      "dataEmprestimo": "2026-03-25",
+      "status": "ativo"
+    },
+    {
+      "id": "emp-1774480461535",
+      "usuarioId": "40d9838e-6104-4dc7-b92c-3ec5763221e9",
+      "livrosIds": [
+        "c5d2e7f3-8b5a-4c0d-9f34-3e5d7a9b1c23"
+      ],
+      "dataEmprestimo": "2026-03-25",
+      "status": "concluído",
+      "dataDevolucao": "2026-03-25"
+    },
+    {
+      "id": "emp-1774480496655",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "c5d2e7f3-8b5a-4c0d-9f34-3e5d7a9b1c23"
+      ],
+      "dataEmprestimo": "2026-03-25",
+      "status": "ativo"
+    },
+    {
+      "id": "emp-1774481009075",
+      "usuarioId": "e7f4a5b5-ad3c-4e2f-b056-5adddc1d3e45",
+      "livrosIds": [
+        "7520380f-6b3c-4fcc-8650-d6ed7c1f3f6e"
+      ],
+      "dataEmprestimo": "2026-03-25",
+      "status": "ativo"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "nome": "Ana Souza",
+      "email": "ana.souza@exemplo.com",
+      "telefone": "(11) 98888-1001"
+    },
+    {
+      "id": "b4c1d8e2-7a6f-4b9c-8e23-2ddd6f8a0b12",
+      "nome": "Bruno Lima",
+      "email": "bruno.lima@exemplo.com",
+      "telefone": "(21) 97777-2002"
+    },
+    {
+      "id": "c5d2e7f3-8b5a-4c0d-9f34-3ddd7a9b1c23",
+      "nome": "Carla Mendes",
+      "email": "carla.mendes@exemplo.com",
+      "telefone": "(31) 96666-3003"
+    },
+    {
+      "id": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "nome": "Diego Rocha",
+      "email": "diego.rocha@exemplo.com",
+      "telefone": "(41) 95555-4004"
+    },
+    {
+      "id": "e7f4a5b5-ad3c-4e2f-b056-5adddc1d3e45",
+      "nome": "Eduarda Alves",
+      "email": "eduarda.alves@exemplo.com",
+      "telefone": "(51) 94444-5005"
+    },
+    {
+      "id": "40d9838e-6104-4dc7-b92c-3ec5763221e9",
+      "nome": "Adriana Coelho Barbosa",
+      "email": "acb2769@gmail.com",
+      "telefone": "32988303800"
+    },
+    {
+      "id": "69af809f-de90-4ef9-a39b-72e7d18791df",
+      "nome": "Miguel Lopes",
+      "email": "lopes@ig.com.br",
+      "telefone": "32 944508977"
+    },
+    {
+      "id": "9827ec76-0406-43c1-9a25-1fa03c7df0f6",
+      "nome": "Gabriel Alves",
+      "email": "galves@gmail.com",
+      "telefone": "32 988769876"
+    }
+  ]
+}
